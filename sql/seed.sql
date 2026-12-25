@@ -1,3 +1,4 @@
+SET NAMES utf8mb4;
 USE skillnest;
 INSERT INTO categories (name, description) VALUES 
 ('Web Development', 'Front-end, back-end and full-stack web technologies.'),
