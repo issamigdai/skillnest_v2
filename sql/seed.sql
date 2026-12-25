@@ -41,3 +41,34 @@ INSERT INTO courses (title, description_courte, formateur, niveau, langue, duree
 ('Network Security Fundamentals',    'Firewalls, VPNs and securing small networks.',                       'Omar Tazi',         'intermediaire', 'en', 22.0, 449.00, 4.3,  240, 'publie',    '2026-10-28', 6),
 ('Ethical Hacking Bootcamp',         'Penetration testing methodology with hands-on labs.',                'Reda Alaoui',       'avance',        'en', 40.0, 699.00, NULL,    0, 'brouillon', NULL,         6),
 ('Secure Coding Practices',          'Avoid the most common vulnerabilities when writing web code.',       'Reda Alaoui',       'avance',        'en', 18.0, 549.00, 4.4,  150, 'publie',    '2026-11-24', 6);
+
+INSERT INTO users (name, email, password, role) VALUES
+('Admin', 'admin@skillnest.ma', '$2y$10$.9wodjTwtUYGgwIEMNjipeDosQ8q6ST2E23s2FkwbxjFce/ZOKShK', 'admin');
+
+INSERT INTO users (name, email, password) VALUES
+('Sara', 'sara@skillnest.ma', '$2y$10$.9wodjTwtUYGgwIEMNjipeDosQ8q6ST2E23s2FkwbxjFce/ZOKShK'),
+('Youssef', 'youssef@skillnest.ma', '$2y$10$.9wodjTwtUYGgwIEMNjipeDosQ8q6ST2E23s2FkwbxjFce/ZOKShK'),
+('Amine', 'amine@skillnest.ma', '$2y$10$.9wodjTwtUYGgwIEMNjipeDosQ8q6ST2E23s2FkwbxjFce/ZOKShK'),
+('Salma', 'salma@skillnest.ma', '$2y$10$.9wodjTwtUYGgwIEMNjipeDosQ8q6ST2E23s2FkwbxjFce/ZOKShK'),
+('Omar', 'omar@skillnest.ma', '$2y$10$.9wodjTwtUYGgwIEMNjipeDosQ8q6ST2E23s2FkwbxjFce/ZOKShK'),
+('Imane', 'imane@skillnest.ma', '$2y$10$.9wodjTwtUYGgwIEMNjipeDosQ8q6ST2E23s2FkwbxjFce/ZOKShK'),
+('Hamza', 'hamza@skillnest.ma', '$2y$10$.9wodjTwtUYGgwIEMNjipeDosQ8q6ST2E23s2FkwbxjFce/ZOKShK'),
+('Nadia', 'nadia@skillnest.ma', '$2y$10$.9wodjTwtUYGgwIEMNjipeDosQ8q6ST2E23s2FkwbxjFce/ZOKShK');
+
+INSERT INTO lessons (course_id, title, position, duration_minutes) VALUES
+(1, 'Structure HTML', 1, 30), (1, 'Les formulaires', 2, 40), (1, 'Introduction au CSS', 3, 45),
+(2, 'Les variables', 1, 25), (2, 'Les fonctions', 2, 40), (2, 'Le DOM', 3, 50),
+(3, 'Components', 1, 35), (3, 'Props and State', 2, 45), (3, 'Hooks', 3, 50),
+(4, 'Node.js Basics', 1, 30), (4, 'Express Routes', 2, 45), (4, 'Building a REST API', 3, 60),
+(5, 'Internet and HTTP', 1, 20), (5, 'HTML Basics', 2, 35), (5, 'CSS Basics', 3, 40),
+(6, 'SELECT et WHERE', 1, 30), (6, 'Les jointures', 2, 50), (6, 'GROUP BY', 3, 40);
+
+INSERT INTO enrollments (user_id, course_id, progress) VALUES
+(2, 1, 100), (2, 2, 60), (2, 3, 20), (2, 6, 0),
+(3, 1, 80), (3, 2, 45), (3, 4, 10),
+(4, 1, 50), (4, 5, 100), (4, 6, 30),
+(5, 2, 70), (5, 3, 0), (5, 6, 90),
+(6, 1, 15), (6, 4, 55), (6, 5, 25),
+(7, 2, 0), (7, 6, 40),
+(8, 1, 5),
+(9, 3, 65);
